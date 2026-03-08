@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{905FE72F-7791-4B72-8E7F-340E0DEE03FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNettyTcp.Server", "src\DotNettyTcp.Server\DotNettyTcp.Server.csproj", "{AF20B327-88C9-48B3-8D5B-89DC0E1F0606}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNettyTcp.Core", "src\DotNettyTcp.Core\DotNettyTcp.Core.csproj", "{E88FB7C6-F70B-4A1D-B28E-92CA5631C880}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNettyTcp.DeviceSimulator", "src\DotNettyTcp.DeviceSimulator\DotNettyTcp.DeviceSimulator.csproj", "{B3679809-57DA-4724-AD41-D3AACB93772D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF20B327-88C9-48B3-8D5B-89DC0E1F0606}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF20B327-88C9-48B3-8D5B-89DC0E1F0606}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF20B327-88C9-48B3-8D5B-89DC0E1F0606}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF20B327-88C9-48B3-8D5B-89DC0E1F0606}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E88FB7C6-F70B-4A1D-B28E-92CA5631C880}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E88FB7C6-F70B-4A1D-B28E-92CA5631C880}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E88FB7C6-F70B-4A1D-B28E-92CA5631C880}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E88FB7C6-F70B-4A1D-B28E-92CA5631C880}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B3679809-57DA-4724-AD41-D3AACB93772D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3679809-57DA-4724-AD41-D3AACB93772D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3679809-57DA-4724-AD41-D3AACB93772D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3679809-57DA-4724-AD41-D3AACB93772D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AF20B327-88C9-48B3-8D5B-89DC0E1F0606} = {905FE72F-7791-4B72-8E7F-340E0DEE03FD}
+		{E88FB7C6-F70B-4A1D-B28E-92CA5631C880} = {905FE72F-7791-4B72-8E7F-340E0DEE03FD}
+		{B3679809-57DA-4724-AD41-D3AACB93772D} = {905FE72F-7791-4B72-8E7F-340E0DEE03FD}
+	EndGlobalSection
+EndGlobal
